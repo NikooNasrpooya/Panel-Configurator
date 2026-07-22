@@ -1,8 +1,12 @@
+import ApplicationSelector from "./components/ApplicationSelector"
+import Header from "./components/Header"
+import StepNavigation from "./components/StepNavigation"
 function App() {
   return (
     <div>
-      <h1>Panel Configurator</h1>
-      <p>Select your product options</p>
+      <Header/>
+      <StepNavigation/>
+      <ApplicationSelector/>
     </div>
   )
 }
